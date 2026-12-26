@@ -1,5 +1,5 @@
 [app]
-title = Public Sector ERP & HR
+title = Public Sector ERP and HR
 package.name = publicsectorerp
 package.domain = org.waleedkhanbazai
 source.dir = .
