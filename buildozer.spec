@@ -1,4 +1,4 @@
-﻿[app]
+[app]
 title = Public Sector ERP
 package.name = publicsectorerp
 package.domain = org.waleedkhanbazai
