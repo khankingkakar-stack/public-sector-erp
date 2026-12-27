@@ -6,7 +6,7 @@ source.dir = .
 source.include_exts = py,png,jpg,kv,atlas,json,db
 version = 16.0.0
 
-requirements = python3,kivy,plyer,pillow,openpyxl,et_xmlfile
+requirements = python3==3.11.6,hostpython3==3.11.6,kivy==2.3.0,charset_normalizer==3.4.1,plyer,pillow,openpyxl,et_xmlfile
 
 icon.filename = %(source.dir)s/assets/logo.png
 presplash.filename = %(source.dir)s/assets/logo.png
